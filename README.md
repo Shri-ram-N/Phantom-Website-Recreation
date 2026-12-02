@@ -4,7 +4,7 @@ A front-end recreation of the Phantom website design using HTML and CSS.
 
 ## Live Demo
 
-https://shri-ram-n.github.io/phantom-website-recreation/
+https://shri-ram-n.github.io/Phantom-Website-Recreation/
 
 ## About the Project
 
